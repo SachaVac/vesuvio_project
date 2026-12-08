@@ -1,0 +1,5 @@
+Model,Parametry,Best_Val_Loss,Test_F0.5,Optimal_Threshold,Train_Time_s,Infer_Time_s
+4_Lite3DTo2D_CNN,26945,0.7538,0.2477,0.55,229.1,76.4
+1_TinyUNet_2.5D,119553,0.7426,0.2456,0.6,59.2,25.5
+2_SegFormer_MiT_B0,3734785,0.7704,0.2077,0.3,77.7,19.6
+3_ConvNeXt_Nano,16900081,0.7822,0.1923,0.15,174.6,40.0
